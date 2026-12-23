@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kimi Cosmetics & Beauty</title>
+<style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('back.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        /* Navigation bar */
+        .navbar {
+            background-color: rgb(185, 64, 84);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .navbar h2 {
+            color: white;
+        }
+
+        .navbar input {
+            padding: 10px;
+            border-radius: 20px;
+            border: 1px solid pink;
+        }
+
+        .navbar button {
+            background-color: burlywood;
+            padding: 8px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Hero section */
+        .hero {
+            background: linear-gradient(to right, rgb(205, 255, 192), white);
+            padding: 40px;
+            text-align: center;
+            border-radius: 15px;
+            margin: 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: black;
+            font-family: Georgia, serif;
+            font-style: oblique;
+        }
+
+        .intro {
+            font-size: 20px;
+            color: #555;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 15px auto;
+        }
+
+        .description {
+            background-color: #fff0f6;
+            padding: 25px;
+            border-radius: 15px;
+            color: #444;
+            font-size: 18px;
+            line-height: 1.7;
+            border-left: 5px solid deeppink;
+            margin: 30px;
+            text-align: center;
+        }
+
+        /* General section headings */
+        .heading {
+            text-align: center;
+            text-decoration: solid;
+            text-transform: uppercase;
+            color: black;
+            font-size: 30px;
+            margin-top: 40px;
+        }
+
+        /* Categories and products */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .category {
+            background-color: pink;
+            color:black;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            width: 200px;
+            font-display: optional;
+            text-decoration: solid;
+        }
+
+        .product {
+            background-color:pink;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            width: 200px;
+        }
+
+        .product img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product button {
+            background-color: deeppink;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        /* Special offers */
+        .offers {
+            background: linear-gradient(to right, pink, deeppink);
+            padding: 35px;
+            text-align: center;
+            margin: 30px;
+            border-radius: 20px;
+            color: white;
+        }
+
+        .offers button {
+            background-color: white;
+            color: deeppink;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+        }
+
+        /* Customer reviews */
+        .review {
+            background-color: #fff0f6;
+            padding: 20px;
+            border-radius: 15px;
+            width: 220px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #8b3048;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+</style>
+</head>
+
+<body>
+
+    <!-- Website heading -->
+    <h1 style="color:black; text-align:center;">
+        <u>KIMI COSMETICS AND BEAUTY</u>
+    </h1>
+
+    <!-- Navigation bar -->
+    <div class="navbar">
+
+        <h2>🌸 KIMI COSMETICS</h2>
+
+        <input type="text" placeholder="Search products...">
+
+        <a href="NAIL.html">
+            <button>NAIL & BRAIDS</button>
+        </a>
+
+        <a href="JEWELY & BODY OILS.html">
+            <button>JEWELY & BODY OILS</button>
+        </a>
+
+        <a href="ABOUT US.html">
+            <button>ABOUT US</button>
+        </a>
+
+    </div>
+    <section class="hero">
+
+        <h1>Beauty Products for You</h1>
+
+        <p class="intro">
+            Discover the best beauty products to
+            make you feel confident and beautiful.
+        </p>
+
+        <button style="background-color:deeppink;
+                       color:white; padding:12px 30px;
+                       border:none; border-radius:25px;">
+            Shop Now
+        </button>
+
+    </section>
+    <p class="description">
+        Welcome to Kimi Cosmetics! We offer quality
+        skincare, makeup and beauty products
+        to help you enjoy your beauty routine.
+    </p>
+
+    <h2 class="heading">OUR CATEGORIES</h2>
+
+    <div class="container">
+
+        <div class="category">
+            <h3>MAKEUP</h3>
+            <p>Discover beautiful makeup products.</p>
+        </div>
+
+        <div class="category">
+            <h3>SKINCARE</h3>
+            <p>Take care of your skin.</p>
+        </div>
+
+        <div class="category">
+            <h3>BODY OILS</h3>
+            <p>Enjoy our beauty oils.</p>
+        </div>
+
+        <div class="category">
+            <h3>NAIL & BRAIDS</h3>
+            <p>Explore beauty accessories.</p>
+        </div>
+
+    </div>
+
+    
+    <h2 class="heading">FEATURED PRODUCTS</h2>
+
+    <div class="container">
+
+       
+
+        <div class="product">
+            <img src="lip gloss.jpg" alt="Lip gloss">
+            <h3>Lip Gloss</h3>
+            <p>Price: 3,000 RWF</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="bodyoil.jpg" alt="Body oil">
+            <h3>Body Oil</h3>
+            <p>Price: 4,000 RWF</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+    
+    <div class="offers">
+
+        <h2>SPECIAL BEAUTY OFFERS!</h2>
+
+        <p style="font-size:20px;">
+            Enjoy amazing offers on selected beauty products.
+        </p>
+
+        <button>Explore Offers</button>
+
+    </div>
+
+    <h2 class="heading">WHAT OUR CUSTOMERS SAY</h2>
+
+    <div class="container">
+
+        <div class="review">
+            <h3>Customer 1</h3>
+            <p>"I love the quality of the beauty products!"</p>
+            <p style="color:orange;">★★★★★</p>
+        </div>
+
+        <div class="review">
+            <h3>Customer 2</h3>
+            <p>"The products are beautiful and affordable."</p>
+            <p style="color:orange;">★★★★★</p>
+        </div>
+
+    </div>
+
+    
+    <footer>
+
+        <h2>KIMI COSMETICS AND BEAUTY</h2>
+
+        <p>Thank you for visiting our website!</p>
+
+        <p>Contact: kimi@example.com</p>
+
+        <p>Follow us on Instagram and Facebook.</p>
+
+        <hr>
+
+    </footer>
+
+</body>
+</html>

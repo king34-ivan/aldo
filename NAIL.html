@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kimi Nails & Braids</title>
+
+    <style>
+
+        /* GENERAL PAGE DESIGN */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff7fa;
+        }
+
+        /* NAVIGATION BAR */
+        .navbar {
+            background-color: rgb(185, 64, 84);
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .navbar h2 {
+            color: white;
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 5px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: burlywood;
+        }
+
+        /* WELCOME SECTION */
+        .hero {
+            background: linear-gradient(to right, #f5b6c9, #fff0f5);
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #9b234b;
+            font-size: 40px;
+            font-family: Georgia, serif;
+        }
+
+        .hero p {
+            color: #555;
+            font-size: 19px;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: 15px auto;
+        }
+
+        .main-button {
+            background-color: deeppink;
+            color: white;
+            padding: 13px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .main-button:hover {
+            background-color: #9b234b;
+        }
+
+        /* SECTION HEADINGS */
+        .heading {
+            text-align: center;
+            color: deeppink;
+            font-size: 30px;
+            margin-top: 45px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        /* PRODUCT CONTAINER */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        /* PRODUCT CARDS */
+        .card {
+            background-color: white;
+            width: 240px;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #9b234b;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .price {
+            color: deeppink;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .card button {
+            background-color: deeppink;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #9b234b;
+        }
+
+        /* SPECIAL OFFER */
+        .offer {
+            background: linear-gradient(to right, #d94b78, #f5a8c1);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 35px 20px;
+            border-radius: 20px;
+        }
+
+        .offer h2 {
+            font-size: 30px;
+        }
+
+        .offer p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* BOOKING SECTION */
+        .booking {
+            background-color: #ffe4ed;
+            padding: 35px 20px;
+            text-align: center;
+            margin: 30px 20px;
+            border-radius: 20px;
+        }
+
+        .booking h2 {
+            color: #9b234b;
+        }
+
+        .booking p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #8b3048;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* MOBILE DESIGN */
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 85%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <div class="navbar">
+
+        <h2>🌸 KIMI COSMETICS</h2>
+
+        <div>
+            <a href="index.html">HOME</a>
+            <a href="NAIL.html">NAILS & BRAIDS</a>
+            <a href="JEWELY & BODY OILS.html">BODY OILS</a>
+            <a href="ABOUT US.html">ABOUT US</a>
+        </div>
+
+    </div>
+
+
+    <!-- WELCOME SECTION -->
+
+    <section class="hero">
+
+        <h1>BEAUTY STARTS HERE!</h1>
+
+        <p>
+            Welcome to Kimi Nails & Braids.
+            Discover beautiful nail designs and
+            amazing braided hairstyles that express
+            your unique style and personality.
+        </p>
+
+        <button class="main-button" onclick="document.getElementById('nails').scrollIntoView({behavior:'smooth'})">
+            Explore Our Designs
+        </button>
+
+    </section>
+
+
+    <!-- NAIL DESIGNS -->
+
+    <h2 class="heading" id="nails">OUR BEAUTIFUL NAIL DESIGNS</h2>
+
+    <p class="subtitle">
+        Discover beautiful nail styles for every occasion.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=500" alt="Nail polish design">
+
+            <h3>Elegant Nail Art</h3>
+
+            <p>
+                Beautiful and creative nail designs
+                for a stylish look.
+            </p>
+
+            <p class="price">From 5,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=500" alt="Pink nail design">
+
+            <h3>Classic Nails</h3>
+
+            <p>
+                Simple and beautiful nail designs
+                for everyday occasions.
+            </p>
+
+            <p class="price">From 4,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=500" alt="Nail art">
+
+            <h3>Luxury Nails</h3>
+
+            <p>
+                Attractive nail designs
+                for special occasions.
+            </p>
+
+            <p class="price">From 8,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- BRAIDED HAIRSTYLES -->
+
+    <h2 class="heading">BEAUTIFUL BRAID STYLES</h2>
+
+    <p class="subtitle">
+        Find your favourite hairstyle and enjoy your beauty.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=500" alt="Beautiful hairstyle">
+
+            <h3>Box Braids</h3>
+
+            <p>
+                Beautiful braided hairstyles
+                with an elegant appearance.
+            </p>
+
+            <p class="price">From 15,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=500" alt="Braided hairstyle inspiration">
+
+            <h3>Modern Braids</h3>
+
+            <p>
+                Attractive hairstyles for
+                your everyday beauty.
+            </p>
+
+            <p class="price">From 12,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=500" alt="Hair style inspiration">
+
+            <h3>Elegant Hairstyles</h3>
+
+            <p>
+                Choose a beautiful hairstyle
+                for your special day.
+            </p>
+
+            <p class="price">From 18,000 RWF</p>
+
+            <button>Book Now</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- SPECIAL OFFER -->
+
+    <div class="offer">
+
+        <h2>🌸 SPECIAL BEAUTY OFFER 🌸</h2>
+
+        <p>
+            Get ready to look beautiful!
+            Enjoy our special offers on selected
+            nail designs and braided hairstyles.
+        </p>
+
+        <button class="main-button">
+            Discover More
+        </button>
+
+    </div>
+
+
+    <!-- BOOKING SECTION -->
+
+    <div class="booking">
+
+        <h2>READY FOR A NEW LOOK?</h2>
+
+        <p>
+            Choose your favourite nail design
+            or hairstyle and contact us to make
+            your booking.
+        </p>
+
+        <button class="main-button"
+                onclick="alert('Please contact Kimi Cosmetics to arrange your booking!')">
+            Make an Enquiry
+        </button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>🌸 KIMI COSMETICS & BEAUTY</h2>
+
+        <p>
+            Thank you for choosing Kimi Cosmetics.
+        </p>
+
+        <p>Contact: kimi@example.com</p>
+
+        <p>Follow us on Instagram and Facebook.</p>
+
+        <hr>
+
+        <p>
+            Copyright © 2026 Kimi Cosmetics.
+            All Rights Reserved.
+        </p>
+
+        <a href="index.html">Home</a>
+
+
+    </footer>
+
+</body>
+
+</html>

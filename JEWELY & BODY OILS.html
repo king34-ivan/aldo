@@ -1,0 +1,461 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kimi Jewelry & Body Oils</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff7fa;
+        }
+
+        /* NAVIGATION BAR */
+        .navbar {
+            background-color: rgb(185, 64, 84);
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .navbar h2 {
+            color: white;
+            margin: 0;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: burlywood;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(to right, pink, white);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #9b234b;
+            font-size: 40px;
+            font-family: Georgia, serif;
+        }
+
+        .hero p {
+            color: #555;
+            font-size: 19px;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* HEADINGS */
+        .heading {
+            color: deeppink;
+            text-align: center;
+            font-size: 30px;
+            margin-top: 45px;
+        }
+
+        .subtitle {
+            color: #666;
+            text-align: center;
+            font-size: 17px;
+        }
+
+        /* PRODUCT CONTAINER */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        /* PRODUCT CARDS */
+        .card {
+            background-color: white;
+            width: 240px;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #9b234b;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .price {
+            color: deeppink !important;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card button {
+            background-color: deeppink;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #9b234b;
+        }
+
+        /* SPECIAL OFFER */
+        .offer {
+            background: linear-gradient(to right, #d94b78, #f5a8c1);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 35px 20px;
+            border-radius: 20px;
+        }
+
+        .offer p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* CONTACT SECTION */
+        .contact {
+            background-color: #ffe4ed;
+            padding: 35px 20px;
+            margin: 30px 20px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #9b234b;
+        }
+
+        .contact p {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #8b3048;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* MOBILE DESIGN */
+        @media (max-width: 600px) {
+
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 85%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <div class="navbar">
+
+        <h2>🌸 KIMI COSMETICS</h2>
+
+        <div>
+            <a href="index.html">HOME</a>
+            <a href="NAIL.html">NAILS & BRAIDS</a>
+            <a href="JEWELY & BODY OILS.html">JEWELRY & BODY OILS</a>
+            <a href="ABOUT US.html">ABOUT US</a>
+        </div>
+
+    </div>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <h1>BEAUTY IN EVERY DETAIL!</h1>
+
+        <p>
+            Discover beautiful jewelry and luxurious
+            body oils at Kimi Cosmetics.
+
+            Explore our collection and find something
+            special to complement your style.
+        </p>
+
+    </section>
+
+
+    <!-- JEWELRY SECTION -->
+
+    <h2 class="heading">OUR BEAUTIFUL JEWELRY</h2>
+
+    <p class="subtitle">
+        Discover accessories that complete your style.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500"
+                 alt="Beautiful jewelry">
+
+            <h3>Beautiful Bracelets</h3>
+
+            <p>
+                Elegant bracelets for everyday
+                style and special occasions.
+            </p>
+
+            <p class="price">From 5,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500"
+                 alt="Gold jewelry">
+
+            <h3>Fashion Necklaces</h3>
+
+            <p>
+                Attractive necklaces to complete
+                your beautiful appearance.
+            </p>
+
+            <p class="price">From 7,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500"
+                 alt="Beautiful rings">
+
+            <h3>Fashion Rings</h3>
+
+            <p>
+                Beautiful rings for your
+                everyday fashion.
+            </p>
+
+            <p class="price">From 4,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- BODY OILS SECTION -->
+
+    <h2 class="heading">OUR BODY OILS COLLECTION</h2>
+
+    <p class="subtitle">
+        Discover body oils for your personal care routine.
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500"
+                 alt="Skincare body oil products">
+
+            <h3>Moisturizing Oil</h3>
+
+            <p>
+                A body care product for
+                your daily skincare routine.
+            </p>
+
+            <p class="price">From 6,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=500"
+                 alt="Beauty oil bottles">
+
+            <h3>Beauty Oil</h3>
+
+            <p>
+                Add a special touch to your
+                everyday beauty routine.
+            </p>
+
+            <p class="price">From 8,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=500"
+                 alt="Body care products">
+
+            <h3>Body Care Oil</h3>
+
+            <p>
+                Enjoy a simple and relaxing
+                body care routine.
+            </p>
+
+            <p class="price">From 5,000 RWF</p>
+
+            <button>Order Now</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- SPECIAL OFFER -->
+
+    <div class="offer">
+
+        <h2>🌸 SPECIAL BEAUTY OFFERS 🌸</h2>
+
+        <p>
+            Discover our beautiful jewelry
+            and body oil collections.
+
+            Find something special for yourself
+            or someone you love!
+        </p>
+
+        <button style="background:white;
+                       color:deeppink;
+                       padding:12px 25px;
+                       border:none;
+                       border-radius:20px;">
+            Explore Products
+        </button>
+
+    </div>
+
+
+    <!-- CONTACT SECTION -->
+
+    <div class="contact">
+
+        <h2>WANT TO ORDER SOMETHING?</h2>
+
+        <p>
+            Find your favourite jewelry or body oil
+            and contact us to make an enquiry.
+        </p>
+
+        <button style="background:deeppink;
+                       color:white;
+                       padding:12px 25px;
+                       border:none;
+                       border-radius:20px;"
+                onclick="alert('Please contact Kimi Cosmetics to place your order!')">
+
+            Contact Us
+
+        </button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>🌸 KIMI COSMETICS & BEAUTY</h2>
+
+        <p>Thank you for shopping with us!</p>
+
+        <p>Contact: kimi@example.com</p>
+
+        <p>Follow us on Instagram and Facebook.</p>
+
+        <hr>
+
+        <p>
+            Copyright © 2026 Kimi Cosmetics.
+            All Rights Reserved.
+        </p>
+
+        <a href="index.html">HOME</a>
+
+        <a href="ABOUT US.html">ABOUT US</a>
+
+    </footer>
+
+</body>
+</html>
